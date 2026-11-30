@@ -1,8 +1,9 @@
 ---
 publishDate: 2026-11-24T08:00:00Z
+updateDate: 2026-11-30T08:00:00Z
 author: 'Studio Lain & Partners'
-title: 'CCNL Area Comunicazione artigiani: ultima tranche di aumenti dal 1° novembre 2026'
-excerpt: 'Dal 1° novembre 2026 scatta la quarta e ultima tranche del rinnovo del CCNL Area Comunicazione del 18 novembre 2024: +40 euro al 4° livello per le imprese artigiane, che sale a 1.848,56 euro.'
+title: 'CCNL Area Comunicazione artigiani e PMI: ultima tranche di aumenti dal 1° novembre 2026'
+excerpt: 'Dal 1° novembre 2026 scatta la quarta e ultima tranche del rinnovo del CCNL Area Comunicazione del 18 novembre 2024: +40 euro al 4° livello per le imprese artigiane (1.848,56 euro) e +47 euro per le PMI non artigiane (1.867,56 euro).'
 category: 'Lavoro'
 faq:
   - q: 'Da quando si applicano i nuovi minimi?'
@@ -10,7 +11,7 @@ faq:
   - q: 'Quanto vale l’aumento al 4° livello?'
     a: 'Per le imprese artigiane 40 euro mensili lordi: il minimo del 4° livello passa da 1.808,56 a 1.848,56 euro. Con questa tranche l’aumento complessivo del rinnovo arriva a 200 euro.'
   - q: 'E per le PMI non artigiane?'
-    a: 'Per le imprese non artigiane a cui si applica il contratto la tranche di novembre 2026 vale 47 euro al 4° livello, per un aumento complessivo di 207 euro.'
+    a: 'Per le imprese non artigiane a cui si applica il contratto la tranche di novembre 2026 vale 47 euro al 4° livello, per un aumento complessivo di 207 euro: il minimo del 4° livello sale a 1.867,56 euro (1A 2.624,63 euro, 6° 1.538,08 euro).'
   - q: 'In Veneto si aggiungono altre voci?'
     a: 'Sì: l’E.R.R. interconfederale di 0,44 euro mensili (0,00254 euro orari), dovuto anche agli apprendisti in misura intera, e, per le imprese non aderenti alla bilateralità, l’E.A.R. di 30, 25 o 55 euro mensili.'
   - q: 'Cosa succede dopo la scadenza del contratto?'
@@ -33,7 +34,7 @@ Dal **1° novembre 2026** scatta la **quarta e ultima tranche** di aumenti del r
 Per le **imprese artigiane** l'aumento al 4° livello è di **40 euro**, che porta l'incremento complessivo del rinnovo a **200 euro**. I nuovi minimi si applicano con la **retribuzione di novembre**.
 
 > [!INBREVE]
-> Dal 1° novembre 2026 le imprese artigiane che applicano il CCNL Area Comunicazione devono aggiornare i minimi con l'ultima tranche del rinnovo del 18 novembre 2024. Al 4° livello l'aumento è di 40 euro e il minimo sale a 1.848,56 euro; al 1A di 56,22 euro, a 2.597,94 euro. Per le PMI non artigiane la tranche vale 47 euro al 4° livello. In Veneto resta l'E.R.R. di 0,44 euro mensili.
+> Dal 1° novembre 2026 le imprese artigiane che applicano il CCNL Area Comunicazione devono aggiornare i minimi con l'ultima tranche del rinnovo del 18 novembre 2024. Al 4° livello l'aumento è di 40 euro e il minimo sale a 1.848,56 euro; al 1A di 56,22 euro, a 2.597,94 euro. Per le PMI non artigiane la tranche vale 47 euro al 4° livello, che sale a 1.867,56 euro. In Veneto resta l'E.R.R. di 0,44 euro mensili.
 
 | Voce                          | Contenuto                                      |
 | ----------------------------- | ---------------------------------------------- |
@@ -42,6 +43,7 @@ Per le **imprese artigiane** l'aumento al 4° livello è di **40 euro**, che por
 | Aumento 4° livello artigiani  | 40,00 euro (totale rinnovo 200,00 euro)        |
 | Aumento 4° livello PMI        | 47,00 euro (totale rinnovo 207,00 euro)        |
 | Minimo 4° livello artigiani   | 1.848,56 euro                                  |
+| Minimo 4° livello PMI         | 1.867,56 euro                                  |
 | Divisore orario / giornaliero | 173 / 26                                       |
 
 ## Quanto aumentano i minimi nelle imprese artigiane?
@@ -77,6 +79,23 @@ _Importi orari lordi in euro. Fonte: Confartigianato Imprese Vicenza, tabella da
 ## E nelle PMI non artigiane?
 
 Per le imprese non artigiane a cui si applica la parte del CCNL dedicata alle PMI la tranche di novembre 2026 è più alta: **47 euro** al 4° livello, **66,05** al 1A, **57,57** al 1B, **54,01** al 2°, **50,65** al 3°, **42,99** al 5 bis, **41,11** al 5° e **38,71** al 6° (fonte: CNA Modena, tabelle ufficiali del rinnovo).
+
+Le parti sociali venete hanno diffuso anche la **tabella per le imprese non artigiane** valida dal 1° novembre 2026 (stessi divisori 173/26, 13 mensilità, orario settimanale di 40 ore).
+
+| Livello | Minimo mensile dal 1/11/2026 | Paga oraria operai dal 1/11/2026 | Paga oraria con E.R.R. |
+| ------- | ---------------------------: | -------------------------------: | ---------------------: |
+| 1A      |                     2.624,63 |                                – |                      – |
+| 1B      |                     2.287,54 |                                – |                      – |
+| 2       |                     2.146,00 |                         12,40462 |               12,40717 |
+| 3       |                     2.012,70 |                         11,63410 |               11,63665 |
+| 4       |                     1.867,56 |                         10,79514 |               10,79769 |
+| 5 bis   |                     1.708,31 |                          9,87462 |                9,87717 |
+| 5       |                     1.633,35 |                          9,44133 |                9,44387 |
+| 6       |                     1.538,08 |                          8,89064 |                8,89318 |
+
+_Retribuzione tabellare lorda in euro. Fonte: Confartigianato Imprese Vicenza, [tabella Area Comunicazione imprese non artigiane dal 1/11/2026](https://www.confartigianatovicenza.it/wp-content/uploads/2026/11/Tab.-retributiva-COMUNICAZIONE-PMI_11.2026.pdf)._
+
+Anche per le imprese non artigiane spettano l'**indennità di funzione del quadro di 51,65 euro** e l'**E.R.R. di 0,44 euro** mensili (0,00254 euro orari).
 
 ## Quali voci venete restano in busta paga?
 
