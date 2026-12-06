@@ -16,3 +16,7 @@ Telefono: 0445602944
 Email: studiolain at studiolain.com
 
 Workflow Pages: .github/workflows/deploy.yml
+
+## Stato
+
+Sito in anteprima su GitHub Pages (SITE_PREVIEW=true), noindex. Produzione su www.studiolain.com non ancora attivata.
