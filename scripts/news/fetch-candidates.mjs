@@ -186,9 +186,23 @@ function classify(post) {
   return { ...item, tipo: 'altro', keep: false, motivo: 'né fonte istituzionale nazionale né CCNL seguito' };
 }
 
-const res = await fetch(API, { headers: { 'user-agent': 'studiolain-news-bot' } });
-if (!res.ok) {
-  console.error(`Feed HTTP ${res.status}`);
+// La connessione a studiolain.com può cadere a tratti (reset del server/firewall):
+// si ritenta più volte con attesa crescente prima di arrendersi.
+const ATTEMPTS = Number(process.env.NEWS_ATTEMPTS || 8);
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+let res;
+for (let i = 1; i <= ATTEMPTS; i++) {
+  try {
+    res = await fetch(API, { headers: { 'user-agent': 'studiolain-news-bot' }, signal: AbortSignal.timeout(30000) });
+    if (res.ok) break;
+    console.error(`Tentativo ${i}/${ATTEMPTS}: HTTP ${res.status}`);
+  } catch (e) {
+    console.error(`Tentativo ${i}/${ATTEMPTS}: ${e.message || e}`);
+  }
+  if (i < ATTEMPTS) await sleep(Math.min(30000, 2000 * i));
+}
+if (!res || !res.ok) {
+  console.error(`Feed non raggiungibile dopo ${ATTEMPTS} tentativi: ${res ? 'HTTP ' + res.status : 'errore di rete'}`);
   process.exit(1);
 }
 const out = (await res.json()).map(classify);
