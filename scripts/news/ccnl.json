@@ -69,13 +69,7 @@
     {
       "id": "commercio-terziario",
       "nome": "Commercio e terziario (incl. viaggiatori e piazzisti)",
-      "keywords": [
-        "terziario",
-        "commercio",
-        "confcommercio",
-        "viaggiatori e piazzisti",
-        "distribuzione e servizi"
-      ]
+      "keywords": ["terziario", "commercio", "confcommercio", "viaggiatori e piazzisti", "distribuzione e servizi"]
     },
     { "id": "dirigenti-commercio", "nome": "Dirigenti commercio", "keywords": ["dirigenti", "manageritalia"] },
     { "id": "farmacie-private", "nome": "Farmacie private", "keywords": ["farmacie", "federfarma"] },
