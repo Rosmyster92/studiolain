@@ -27,7 +27,7 @@
     {
       "id": "edilizia-industria",
       "nome": "Edilizia industria (operai e impiegati)",
-      "keywords": ["edilizia", "edili", "ance ", "feneal", "filca", "fillea"]
+      "keywords": ["edilizia", "edili", "ance ", "feneal", "filca-cisl", "fillea-cgil"]
     },
     {
       "id": "area-meccanica-artigiani",
@@ -64,7 +64,7 @@
     {
       "id": "studi-professionali",
       "nome": "Studi professionali",
-      "keywords": ["studi professionali", "confprofessioni"]
+      "keywords": ["studi professionali", "confprofessioni", "attività professionali"]
     },
     {
       "id": "commercio-terziario",
@@ -73,9 +73,6 @@
         "terziario",
         "commercio",
         "confcommercio",
-        "filcams",
-        "fisascat",
-        "uiltucs",
         "viaggiatori e piazzisti",
         "distribuzione e servizi"
       ]

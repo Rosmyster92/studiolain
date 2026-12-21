@@ -138,8 +138,11 @@ function classify(post) {
     item.fonte_citata &&
     /INPS|Inps|INAIL|Agenzia|Ministero|Ispettorato|Presidenza|D\.L\.|D\.Lgs|L\. n\./.test(item.fonte_citata);
   if (isCcnl(text) && !naz) {
-    const has = (k) => new RegExp(`(^|[^a-zà-ù])${k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`, 'i').test(low);
-    const score = (c) => c.keywords.reduce((n, k) => n + (has(k) ? 1 : 0), 0);
+    // Punteggio sui contratti gestiti: prima l'oggetto (peso doppio), poi il testo.
+    const esc = (k) => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const has = (k, t) => new RegExp(`(^|[^a-zà-ù])${esc(k)}`, 'i').test(t);
+    const lowOggetto = (item.oggetto || '').toLowerCase();
+    const score = (c) => c.keywords.reduce((n, k) => n + (has(k, lowOggetto) ? 2 : 0) + (has(k, low) ? 1 : 0), 0);
     const ccnl = cfg.ccnl
       .map((c) => [c, score(c)])
       .filter(([, n]) => n > 0)
